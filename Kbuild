@@ -19,9 +19,15 @@ ifeq ($(CONFIG_ARCH_ALOR),y)
 dtbo-y += alor-ese.dtbo
 endif
 
+ifeq ($(CONFIG_MMI_DEVICE_DTBS),y)
+
+dtbo-$(CONFIG_VANTG_DTB) += canoe-ese-vantg-evb.dtbo
+
+else
 ifeq ($(CONFIG_ARCH_CANOE),y)
 dtbo-y += canoe-ese.dtbo
 endif
+endif  #end of CONFIG_MMI_DEVICE_DTBS
 
 ifeq ($(CONFIG_ARCH_CHORA),y)
 dtbo-y += chora-ese.dtbo
