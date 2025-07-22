@@ -22,6 +22,7 @@ endif
 ifeq ($(CONFIG_MMI_DEVICE_DTBS),y)
 
 dtbo-$(CONFIG_VANTG_DTB) += canoe-ese-vantg-evb.dtbo
+dtbo-$(CONFIG_BLANC_DTB) += canoe-ese-blanc-evb.dtbo
 
 else
 ifeq ($(CONFIG_ARCH_CANOE),y)
