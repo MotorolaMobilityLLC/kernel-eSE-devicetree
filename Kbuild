@@ -27,6 +27,14 @@ ifeq ($(CONFIG_ARCH_VIENNA),y)
 dtbo-y += vienna-ese.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_TUNA),y)
+dtbo-y += tuna-ese.dtbo
+endif
+
+ifeq ($(CONFIG_ARCH_KERA),y)
+dtbo-y += kera-ese.dtbo
+endif
+
 always-y	:= $(dtb-y) $(dtbo-y)
 subdir-y	:= $(dts-dirs)
 clean-files	:= *.dtb *.dtbo
