@@ -5,6 +5,7 @@ dtbo-$(CONFIG_CTWOV_DTB) += pineapple-ese-ctwov-evb.dtbo
 
 dtbo-$(CONFIG_ARCFOX_DTB) += pineapple-ese-arcfox-evt3.dtbo
 dtbo-$(CONFIG_CTWO_DTB) += pineapple-ese-ctwo-evb3.dtbo
+dtbo-$(CONFIG_eiger_DTB) += cliffs-ese-eiger-evt.dtbo
 
 else
 ifeq ($(CONFIG_ARCH_PINEAPPLE),y)
