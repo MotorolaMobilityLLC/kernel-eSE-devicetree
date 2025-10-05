@@ -35,6 +35,10 @@ ifeq ($(CONFIG_ARCH_KERA),y)
 dtbo-y += kera-ese.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_ART),y)
+dtbo-y += art-ese.dtbo
+endif
+
 always-y	:= $(dtb-y) $(dtbo-y)
 subdir-y	:= $(dts-dirs)
 clean-files	:= *.dtb *.dtbo
