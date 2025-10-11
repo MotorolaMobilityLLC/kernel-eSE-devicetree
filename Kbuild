@@ -24,6 +24,7 @@ ifeq ($(CONFIG_MMI_DEVICE_DTBS),y)
 dtbo-$(CONFIG_VANTG_DTB) += canoe-ese-vantg-evb.dtbo
 dtbo-$(CONFIG_BLANC_DTB) += alor-ese-blanc-evb.dtbo
 dtbo-$(CONFIG_VANTAGE_DTB) += alor-ese-vantage-dvt1b.dtbo
+dtbo-$(CONFIG_AVR_DTB) += alor-ese-avr-evb.dtbo
 
 else
 ifeq ($(CONFIG_ARCH_CANOE),y)
