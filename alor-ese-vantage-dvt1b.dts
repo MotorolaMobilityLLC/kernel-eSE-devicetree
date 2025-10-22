@@ -20,5 +20,5 @@
 	compatible = "qcom,alor-atp", "qcom,alor", "qcom,alorp-atp",
 			"qcom,alorp", "qcom,atp";
 	qcom,msm-id = <685 0x10000>;
-	qcom,board-id = <0x41 0xB1B0>;
+	qcom,board-id = <0x41 0xB1B0>, <0x41 0xC000>;
 };
