@@ -37,6 +37,8 @@ endif
 
 ifeq ($(CONFIG_ARCH_ART),y)
 dtbo-y += art-ese.dtbo
+dtbo-y += artl-ese.dtbo
+dtbo-y += arth-ese.dtbo
 endif
 
 always-y	:= $(dtb-y) $(dtbo-y)
