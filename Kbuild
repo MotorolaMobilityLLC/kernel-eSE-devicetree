@@ -35,11 +35,17 @@ ifeq ($(CONFIG_ARCH_KERA),y)
 dtbo-y += kera-ese.dtbo
 endif
 
+ifeq ($(CONFIG_MMI_DEVICE_DTBS),y)
+
+dtbo-$(CONFIG_WUKONG_DTB) += art-ese-wukong-evb.dtbo
+
+else
 ifeq ($(CONFIG_ARCH_ART),y)
 dtbo-y += art-ese.dtbo
 dtbo-y += artl-ese.dtbo
 dtbo-y += arth-ese.dtbo
 endif
+endif #end of CONFIG_MMI_DEVICE_DTBS
 
 ifeq ($(CONFIG_ARCH_PEBBLE),y)
 dtbo-y += pebble-ese.dtbo
