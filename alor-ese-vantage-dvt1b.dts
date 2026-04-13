@@ -6,6 +6,8 @@
 /dts-v1/;
 /plugin/;
 
+#define VANTAGE_RADIO_JAPAN 3
+
 &soc {
 	st54spi_gpio {
 		status = "ok";
@@ -20,5 +22,5 @@
 	compatible = "qcom,alor-atp", "qcom,alor", "qcom,alorp-atp",
 			"qcom,alorp", "qcom,atp";
 	qcom,msm-id = <685 0x10000>;
-	qcom,board-id = <0x41 0xB1B0>, <0x41 0xC000>;
+	qcom,board-id = <0x41 0xB1B0>, <0x41 0xC000>, <(VANTAGE_RADIO_JAPAN <<8 | 0x41) 0xA100>;
 };
